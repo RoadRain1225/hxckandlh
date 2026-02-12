@@ -20,6 +20,8 @@ class MybatisQuickApplicationTests {
     public void testFindAll(){
         List<Dept> userList = userMapper.findAll();
         userList.forEach(System.out::println);
+
+        System.out.println(userList);
     }
 
 }
