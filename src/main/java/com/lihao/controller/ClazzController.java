@@ -29,6 +29,8 @@ public class ClazzController {
         System.out.println(param.toString());
         //查询到的数据用分页工具管理
         PageResult<Clazz> list1 = clazzService.list(param);
+        System.out.println(list1.toString());
+        System.out.println("测试一下Git有没有生效");
 
         //需要返回的是一个Clazz分页结果集
     return Result.success(list1);
