@@ -1,0 +1,246 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
+  <component name="ChangeListManager">
+    <list default="true" id="1ffa3ddb-a635-4ef0-a304-c08322134fc6" name="更改" comment="测试二次修改推送">
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+    </list>
+    <option name="SHOW_DIALOG" value="false" />
+    <option name="HIGHLIGHT_CONFLICTS" value="true" />
+    <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
+    <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="FileTemplateManagerImpl">
+    <option name="RECENT_TEMPLATES">
+      <list>
+        <option value="AnnotationType" />
+        <option value="Interface" />
+        <option value="Class" />
+      </list>
+    </option>
+  </component>
+  <component name="Git.Settings">
+    <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
+  </component>
+  <component name="MarkdownSettingsMigration">
+    <option name="stateVersion" value="1" />
+  </component>
+  <component name="MavenImportPreferences">
+    <option name="generalSettings">
+      <MavenGeneralSettings>
+        <option name="localRepository" value="E:\Programme\maven-stash" />
+        <option name="mavenHomeTypeForPersistence" value="WRAPPER" />
+        <option name="userSettingsFile" value="E:\Programme\software\apache-maven-3.9.9\conf\settings.xml" />
+      </MavenGeneralSettings>
+    </option>
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
+  <component name="ProjectId" id="3513dQj4yzTDBgtSOaFZDCt77br" />
+  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
+  <component name="ProjectViewState">
+    <option name="hideEmptyMiddlePackages" value="true" />
+    <option name="showLibraryContents" value="true" />
+  </component>
+  <component name="PropertiesComponent">{
+  &quot;keyToString&quot;: {
+    &quot;JUnit.MybatisQuickApplicationTests.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.MybatisQuickApplicationTests.testFindAll.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.TestEmpMapper.testCountEmpGenderData.executor&quot;: &quot;Run&quot;,
+    &quot;JUnit.testEmpLog.test.executor&quot;: &quot;Run&quot;,
+    &quot;RequestMappingsPanelOrder0&quot;: &quot;0&quot;,
+    &quot;RequestMappingsPanelOrder1&quot;: &quot;1&quot;,
+    &quot;RequestMappingsPanelWidth0&quot;: &quot;75&quot;,
+    &quot;RequestMappingsPanelWidth1&quot;: &quot;75&quot;,
+    &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;Spring Boot.MybatisQuickApplication.executor&quot;: &quot;Run&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;master&quot;,
+    &quot;kotlin-language-version-configured&quot;: &quot;true&quot;,
+    &quot;last_opened_file_path&quot;: &quot;E:/Programme/WorkSpace/idea/Mybatis_quick&quot;,
+    &quot;node.js.detected.package.eslint&quot;: &quot;true&quot;,
+    &quot;node.js.detected.package.tslint&quot;: &quot;true&quot;,
+    &quot;node.js.selected.package.eslint&quot;: &quot;(autodetect)&quot;,
+    &quot;node.js.selected.package.tslint&quot;: &quot;(autodetect)&quot;,
+    &quot;nodejs_package_manager_path&quot;: &quot;npm&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;,
+    &quot;vue.rearranger.settings.migration&quot;: &quot;true&quot;,
+    &quot;应用程序.Demo.executor&quot;: &quot;Run&quot;
+  },
+  &quot;keyToStringList&quot;: {
+    &quot;DatabaseDriversLRU&quot;: [
+      &quot;mysql&quot;
+    ]
+  }
+}</component>
+  <component name="RecentsManager">
+    <key name="CopyFile.RECENT_KEYS">
+      <recent name="E:\Programme\WorkSpace\idea\Mybatis_quick\src\main\resources" />
+    </key>
+  </component>
+  <component name="RunManager">
+    <configuration name="Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="com.lihao.Demo" />
+      <module name="Mybatis_quick" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lihao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MybatisQuickApplicationTests" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Mybatis_quick" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lihao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.lihao" />
+      <option name="MAIN_CLASS_NAME" value="com.lihao.MybatisQuickApplicationTests" />
+      <option name="TEST_OBJECT" value="class" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MybatisQuickApplicationTests.testFindAll" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Mybatis_quick" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lihao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.lihao" />
+      <option name="MAIN_CLASS_NAME" value="com.lihao.MybatisQuickApplicationTests" />
+      <option name="METHOD_NAME" value="testFindAll" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="TestEmpMapper.testCountEmpGenderData" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Mybatis_quick" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lihao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.lihao" />
+      <option name="MAIN_CLASS_NAME" value="com.lihao.TestEmpMapper" />
+      <option name="METHOD_NAME" value="testCountEmpGenderData" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="testEmpLog.test" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="Mybatis_quick" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="com.lihao.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="com.lihao" />
+      <option name="MAIN_CLASS_NAME" value="com.lihao.testEmpLog" />
+      <option name="METHOD_NAME" value="test" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="MybatisQuickApplication" type="SpringBootApplicationConfigurationType" factoryName="Spring Boot" nameIsGenerated="true">
+      <module name="Mybatis_quick" />
+      <option name="SPRING_BOOT_MAIN_CLASS" value="com.lihao.MybatisQuickApplication" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.MybatisQuickApplicationTests.testFindAll" />
+        <item itemvalue="JUnit.TestEmpMapper.testCountEmpGenderData" />
+        <item itemvalue="JUnit.testEmpLog.test" />
+        <item itemvalue="应用程序.Demo" />
+        <item itemvalue="JUnit.MybatisQuickApplicationTests" />
+      </list>
+    </recent_temporary>
+  </component>
+  <component name="SharedIndexes">
+    <attachedChunks>
+      <set>
+        <option value="jdk-21.0.2-openjdk-21.0.2-4caba194b151-4f524021" />
+        <option value="jdk-22-openjdk-22-4caba194b151-f504ca98" />
+      </set>
+    </attachedChunks>
+  </component>
+  <component name="SpellCheckerSettings" RuntimeDictionaries="0" Folders="0" CustomDictionaries="0" DefaultDictionary="应用程序级" UseSingleDictionary="true" transferred="true" />
+  <component name="TaskManager">
+    <task active="true" id="Default" summary="默认任务">
+      <changelist id="1ffa3ddb-a635-4ef0-a304-c08322134fc6" name="更改" comment="" />
+      <created>1742710580163</created>
+      <option name="number" value="Default" />
+      <option name="presentableId" value="Default" />
+      <updated>1742710580163</updated>
+      <workItem from="1762263844109" duration="1882000" />
+      <workItem from="1762325249678" duration="386000" />
+      <workItem from="1762325644683" duration="2621000" />
+      <workItem from="1762479564483" duration="1857000" />
+      <workItem from="1762483915638" duration="18168000" />
+      <workItem from="1762654189726" duration="5770000" />
+      <workItem from="1762756809276" duration="882000" />
+      <workItem from="1762779256165" duration="4990000" />
+      <workItem from="1762826260407" duration="3242000" />
+      <workItem from="1762840794913" duration="2999000" />
+      <workItem from="1763124185748" duration="832000" />
+      <workItem from="1763261985103" duration="8483000" />
+      <workItem from="1763276460809" duration="1206000" />
+      <workItem from="1763359386891" duration="1394000" />
+      <workItem from="1763360798416" duration="345000" />
+      <workItem from="1763361164748" duration="75000" />
+      <workItem from="1763361357024" duration="1056000" />
+      <workItem from="1763383087914" duration="4354000" />
+      <workItem from="1763435180653" duration="644000" />
+      <workItem from="1763463870819" duration="8977000" />
+      <workItem from="1763623797437" duration="4472000" />
+      <workItem from="1763637271787" duration="9895000" />
+      <workItem from="1763780701180" duration="25551000" />
+      <workItem from="1763880479907" duration="6101000" />
+      <workItem from="1763950051881" duration="625000" />
+      <workItem from="1763962932972" duration="854000" />
+      <workItem from="1763976533460" duration="11289000" />
+      <workItem from="1764076912238" duration="1667000" />
+      <workItem from="1764214339600" duration="6798000" />
+      <workItem from="1764244583397" duration="4832000" />
+      <workItem from="1764388253603" duration="1014000" />
+      <workItem from="1764469549780" duration="6476000" />
+      <workItem from="1768528269726" duration="9000" />
+      <workItem from="1768529351972" duration="674000" />
+      <workItem from="1768531394264" duration="5511000" />
+      <workItem from="1768650236551" duration="771000" />
+      <workItem from="1770778178811" duration="901000" />
+    </task>
+    <servers />
+  </component>
+  <component name="TypeScriptGeneratedFilesManager">
+    <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Revert &quot;初始化项目&quot;&#10;&#10;This reverts commit 7c6e7652" />
+    <MESSAGE value="测试二次修改推送" />
+    <option name="LAST_COMMIT_MESSAGE" value="测试二次修改推送" />
+  </component>
+  <component name="XSLT-Support.FileAssociations.UIState">
+    <expand />
+    <select />
+  </component>
+</project>
